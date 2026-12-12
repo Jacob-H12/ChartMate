@@ -1,0 +1,4 @@
+# Python 3.10 or later. Core metrics use the standard library only.
+numpy>=1.21        # SNR and playback checks, figures
+matplotlib>=3.5    # Figures 3 and 4
+# External tools: pandoc (Word to text, used by prepare_data.py); ffmpeg (only with --audio)
